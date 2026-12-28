@@ -29,6 +29,10 @@ Used in [2].
 Computes probability of Schwinger pair production. (This is an updated code that is much faster than DiracGPU.ipynb.)
 Used in [2].
 
+### SWF_LF_jax.ipynb
+
+Schwinger and nonlinear Breit-Wheeler on the light front. Used for [4].
+
 
 ## References
 
@@ -45,4 +49,8 @@ arXiv:2512.16889 [hep-ph]
 
 3. P. Semren and G. Torgrimsson,\
 **Scattered wave functions and worldline instantons for particle production in curved spacetime**\
-(to appear)
+Phys. Rev. D **114**, 045015 (2026)
+
+4. Greger Torgrimsson,\
+**Scattered wave functions for nonperturbative pair production in multidimensional backgrounds, on the light front, beyond plane waves**\
+*to appear*
