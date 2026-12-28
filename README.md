@@ -31,7 +31,7 @@ Used in [2].
 
 ### SWF_LF_jax.ipynb
 
-Schwinger and nonlinear Breit-Wheeler on the light front. Used for [4].
+Schwinger and nonlinear Breit-Wheeler pair production on the light front. Used for [4].
 
 
 ## References
